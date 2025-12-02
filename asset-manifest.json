@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/ganesh-portfolio/static/css/main.74dae289.css",
+    "main.js": "/ganesh-portfolio/static/js/main.2b313dc8.js",
+    "static/js/453.cc5dc1d2.chunk.js": "/ganesh-portfolio/static/js/453.cc5dc1d2.chunk.js",
+    "index.html": "/ganesh-portfolio/index.html",
+    "main.74dae289.css.map": "/ganesh-portfolio/static/css/main.74dae289.css.map",
+    "main.2b313dc8.js.map": "/ganesh-portfolio/static/js/main.2b313dc8.js.map",
+    "453.cc5dc1d2.chunk.js.map": "/ganesh-portfolio/static/js/453.cc5dc1d2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.74dae289.css",
+    "static/js/main.2b313dc8.js"
+  ]
+}
